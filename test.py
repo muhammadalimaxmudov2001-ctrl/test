@@ -1,4 +1,4 @@
-moshinalar = ("bmw", "Mercedes", "Chevrolet")
+moshinalar = ["bmw", "Mercedes", "Chevrolet"]
 
 
 moshinalar.append("Porsche") # ohiriga yangi qiymat qoshamiz 
