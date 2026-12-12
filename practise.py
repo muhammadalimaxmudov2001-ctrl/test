@@ -466,54 +466,51 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 def qoshish(a, b):
     natija = a + b
     return natija
-
-
-
-
 
 def kopaytirish(a, b):
     natija = a * b
     return natija
 
-
-
-
-
 def ayrish(a, b):
     natija = a - b
     return natija
-
-
-
 
 def bolish(a, b):
     natija = a / b
     return natija
 
+try:
+    a = int(input("Birinchi sonni kiriting: "))
+    b = input("Amal kiriting (+, -, * , / ): ")
+    c = int(input("Ikinchi sonni kiriting: "))
+    
+    if b == "+":
+        javob = qoshish(a, c)
+        print(javob)
+        
+    elif b == "-":
+        javob = ayrish(a,c)
+        print(javob)
+        
+        
+    elif b == "-":
+        javob = ayrish(a,c)
+        print(javob)
+        
+        
+    elif b == "*":
+        javob = kopaytirish(a,c)
+        print(javob)    
+        
+        
+        
+        
+    elif b == "/":
+        javob = bolish(a,c)
+        print(javob)       
 
-a = int(input("Birinchi sonni kiriting: "))
-b = input("Amal kiriting (+, -, * , / ): ")
-c = int(input("Ikinchi sonni kiriting: "))
-
-
-javob = bolish()
-print(javob)
-
+except:
+    print("xatolik bor")
