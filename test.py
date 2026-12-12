@@ -77,3 +77,37 @@
 
 
 
+
+
+
+###############    DEF funksiyasi   ############### 
+
+
+# def qoshish(a, b):
+#     natija = a + b
+#     return natija
+
+
+# #chiqariw
+
+# javob = qoshish(3, 5)
+# print(javob) # -> 8
+
+
+
+
+
+# try:
+#     son = int(input("Son kiriting: "))
+#     natija = 100 / son
+    
+# except ZeroDivisionError:
+#     print("0 ga bo'linmaydi")
+
+# except ValueError:
+#     print("Faqat son")
+    
+# finally:
+#     print("tugadi")
+    
+    
