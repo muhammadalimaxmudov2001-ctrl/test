@@ -409,3 +409,33 @@
 
 
 
+#################    KALKULATOR    ##################
+
+
+
+
+
+
+print("===== CALCULATOR =====")
+
+num1 = int(input("Birinchi sonni kiriting: "))
+operator = input("Amalni kiriting (+, -, *, /): ")
+num2 = int(input("Ikkinchi sonni kiriting: "))
+
+if operator == "+":
+    print("Natija:", num1 + num2)
+
+elif operator == "-":
+    print("Natija:", num1 - num2)
+
+elif operator == "*":
+    print("Natija:", num1 * num2)
+
+elif operator == "/":
+    if num2 != 0:
+        print("Natija:", num1 / num2)
+    else:
+        print("0 ga bo'lish mumkin emas!")
+
+else:
+    print("Noto'g'ri amal kiritildi!")
