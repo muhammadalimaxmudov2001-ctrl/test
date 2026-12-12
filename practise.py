@@ -463,54 +463,54 @@
 
 
 
+##########################           KALKULATORIM           ########################
 
 
+# def qoshish(a, b):
+#     natija = a + b
+#     return natija
 
-def qoshish(a, b):
-    natija = a + b
-    return natija
+# def kopaytirish(a, b):
+#     natija = a * b
+#     return natija
 
-def kopaytirish(a, b):
-    natija = a * b
-    return natija
+# def ayrish(a, b):
+#     natija = a - b
+#     return natija
 
-def ayrish(a, b):
-    natija = a - b
-    return natija
+# def bolish(a, b):
+#     natija = a / b
+#     return natija
 
-def bolish(a, b):
-    natija = a / b
-    return natija
-
-try:
-    a = int(input("Birinchi sonni kiriting: "))
-    b = input("Amal kiriting (+, -, * , / ): ")
-    c = int(input("Ikinchi sonni kiriting: "))
+# try:
+#     a = int(input("Birinchi sonni kiriting: "))
+#     b = input("Amal kiriting (+, -, * , / ): ")
+#     c = int(input("Ikinchi sonni kiriting: "))
     
-    if b == "+":
-        javob = qoshish(a, c)
-        print(javob)
+#     if b == "+":
+#         javob = qoshish(a, c)
+#         print(javob)
         
-    elif b == "-":
-        javob = ayrish(a,c)
-        print(javob)
-        
-        
-    elif b == "-":
-        javob = ayrish(a,c)
-        print(javob)
+#     elif b == "-":
+#         javob = ayrish(a,c)
+#         print(javob)
         
         
-    elif b == "*":
-        javob = kopaytirish(a,c)
-        print(javob)    
+#     elif b == "-":
+#         javob = ayrish(a,c)
+#         print(javob)
+        
+        
+#     elif b == "*":
+#         javob = kopaytirish(a,c)
+#         print(javob)    
         
         
         
         
-    elif b == "/":
-        javob = bolish(a,c)
-        print(javob)       
+#     elif b == "/":
+#         javob = bolish(a,c)
+#         print(javob)       
 
-except:
-    print("xatolik bor")
+# except:
+#     print("xatolik bor")
