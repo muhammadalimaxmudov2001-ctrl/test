@@ -486,16 +486,6 @@ def qoshish(a, b):
     return natija
 
 
-a = int(input("Birinchi sonni kiriting: "))
-b = input("Amal kiriting (+, -, * , / ): ")
-c = int(input("Ikinchi sonni kiriting: "))
-
-
-javob = qoshish()
-print(javob)
-
-
-
 
 
 
@@ -504,42 +494,12 @@ def kopaytirish(a, b):
     return natija
 
 
-a = int(input("Birinchi sonni kiriting: "))
-b = input("Amal kiriting (+, -, * , / ): ")
-c = int(input("Ikinchi sonni kiriting: "))
-
-
-javob = kopaytirish()
-print(javob)
-
-
-
-
-
-
-
-
 
 
 
 def ayrish(a, b):
     natija = a - b
     return natija
-
-
-a = int(input("Birinchi sonni kiriting: "))
-b = input("Amal kiriting (+, -, * , / ): ")
-c = int(input("Ikinchi sonni kiriting: "))
-
-
-javob = ayrish()
-print(javob)
-
-
-
-
-
-
 
 
 
