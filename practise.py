@@ -416,26 +416,144 @@
 
 
 
-print("===== CALCULATOR =====")
+# print("===== CALCULATOR =====")
 
-num1 = int(input("Birinchi sonni kiriting: "))
-operator = input("Amalni kiriting (+, -, *, /): ")
-num2 = int(input("Ikkinchi sonni kiriting: "))
+# num1 = int(input("Birinchi sonni kiriting: "))
+# operator = input("Amalni kiriting (+, -, *, /): ")
+# num2 = int(input("Ikkinchi sonni kiriting: "))
 
-if operator == "+":
-    print("Natija:", num1 + num2)
+# if operator == "+":
+#     print("Natija:", num1 + num2)
 
-elif operator == "-":
-    print("Natija:", num1 - num2)
+# elif operator == "-":
+#     print("Natija:", num1 - num2)
 
-elif operator == "*":
-    print("Natija:", num1 * num2)
+# elif operator == "*":
+#     print("Natija:", num1 * num2)
 
-elif operator == "/":
-    if num2 != 0:
-        print("Natija:", num1 / num2)
-    else:
-        print("0 ga bo'lish mumkin emas!")
+# elif operator == "/":
+#     if num2 != 0:
+#         print("Natija:", num1 / num2)
+#     else:
+#         print("0 ga bo'lish mumkin emas!")
 
-else:
-    print("Noto'g'ri amal kiritildi!")
+# else:
+#     print("Noto'g'ri amal kiritildi!")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+def qoshish(a, b):
+    natija = a + b
+    return natija
+
+
+a = int(input("Birinchi sonni kiriting: "))
+b = input("Amal kiriting (+, -, * , / ): ")
+c = int(input("Ikinchi sonni kiriting: "))
+
+
+javob = qoshish()
+print(javob)
+
+
+
+
+
+
+def kopaytirish(a, b):
+    natija = a * b
+    return natija
+
+
+a = int(input("Birinchi sonni kiriting: "))
+b = input("Amal kiriting (+, -, * , / ): ")
+c = int(input("Ikinchi sonni kiriting: "))
+
+
+javob = kopaytirish()
+print(javob)
+
+
+
+
+
+
+
+
+
+
+
+def ayrish(a, b):
+    natija = a - b
+    return natija
+
+
+a = int(input("Birinchi sonni kiriting: "))
+b = input("Amal kiriting (+, -, * , / ): ")
+c = int(input("Ikinchi sonni kiriting: "))
+
+
+javob = ayrish()
+print(javob)
+
+
+
+
+
+
+
+
+
+
+def bolish(a, b):
+    natija = a / b
+    return natija
+
+
+a = int(input("Birinchi sonni kiriting: "))
+b = input("Amal kiriting (+, -, * , / ): ")
+c = int(input("Ikinchi sonni kiriting: "))
+
+
+javob = bolish()
+print(javob)
+
