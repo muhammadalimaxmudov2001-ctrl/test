@@ -514,3 +514,170 @@
 
 # except:
 #     print("xatolik bor")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# def qoshish():
+#     nom = input("Nima narsa oldingiz?: ")
+#     summa = int(input("narxichi?: "))
+
+#     fayl = open("alibe.txt", "a")
+#     fayl.write(nom + str(summa) + " so'm\n")
+#     fayl.close()
+
+#     print("Harajat qo'shildi!")
+
+# def korish():
+#     fayl = open("harajatlar.txt", "r")
+#     print(fayl.read())
+#     fayl.close()
+
+# while True:
+#     print("1. Harajat qo'shish")
+#     print("2. Harajatlarni ko'rish")
+#     print("3. Chiqish")
+
+#     tanlov = input("Tanlang: ")
+
+#     if tanlov == "1":
+#         qoshish()
+#     elif tanlov == "2":
+#         korish()
+#     elif tanlov == "3":
+#         break
+#     else:
+#         print("Summa xatoku okomla!")
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+  
+  
+
+
+# def qoshish():
+#     nom = input("nma oldingiz okomla: ")
+#     summa = int(input("nichpulga: "))
+
+#     with open("alibe.txt", "a") as fayl:
+#         fayl.write(nom + " - " + str(summa) + " so'm\n")
+
+#     print("Harajat qo'shildi!")
+
+
+# def korish():
+#     with open("harajatlar.txt", "r") as fayl:
+#         print(fayl.read())
+
+
+# while True:
+#     print("\n1. Harajat qo'shish")
+#     print("2. Harajatlarni ko'rish")
+#     print("3. Chiqish")
+
+#     tanlov = input("Tanlang: ")
+
+#     if tanlov == "1":
+#         qoshish()
+#     elif tanlov == "2":
+#         korish()
+#     elif tanlov == "3":
+#         break
+#     else:
+#         print("Noto'g'ri tanlov!")
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
