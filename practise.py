@@ -679,5 +679,48 @@
         
         
         
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+class Car:
+    def __init__(self, brend, yili, ishlab_chiqarilgan_joy):
+        self.brend = brend
+        self.yili = yili
+        self.ishlab_chiqarilgan_joy = ishlab_chiqarilgan_joy
         
+    def malumot(self):
+        print("Brend", self.brend)
+        print("yili", self.yili)
+        print("ishlab chiqarilgan joyi", self.ishlab_chiqarilgan_joy)
+        
+    def sotuvga_keldi(self):
+        print(f"moshina sotuvga keldi, {self.brend}")        
+        
+        
+        
+####  obyekt yaratish
+
+
+moshina1 = Car("BMW", 2026, "Germaniya")
+
+
+moshina1.malumot()
+
+moshina1.sotuvga_keldi()       
         
